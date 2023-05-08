@@ -14,7 +14,7 @@ Alternatively, you can download the source code from the GitHub repository and b
 
 ## Usage
 
-[See API reference](path/to/documentation.xml#MyNamespace.MyClass.MyMethod)
+[See API reference] (https://github.com/Igben-Nehemiah/UnitService/raw/main/documentation/UnitService.xml)
 
 ## Contributing
 
