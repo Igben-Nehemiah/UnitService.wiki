@@ -14,7 +14,22 @@ Alternatively, you can download the source code from the GitHub repository and b
 
 ## Usage
 
-[See API reference](https://github.com/Igben-Nehemiah/UnitService/suites/12756800218/artifacts/685735523)
+To get the link to the latest documentation, run the following JavaScript code:
+```javascript
+<script>
+fetch('https://api.github.com/repos/Igben-Nehemiah/UnitService/actions/artifacts')
+  .then(response => response.json())
+  .then(data => {
+    const latestArtifactId = data.artifacts[0].id;
+    const artifactUrl = `https://github.com/Igben-Nehemiah/UnitService/actions/artifacts/${latestArtifactId}`;
+    document.querySelector('#documentation-link').href = artifactUrl;
+  })
+  .catch(error => {
+    console.error(error);
+  });
+</script>
+```
+
 
 ## Contributing
 
@@ -27,3 +42,5 @@ To contribute to My C# Library, follow these steps:
 5. Create a pull request from your forked repository to the main repository.
 
 We welcome contributions of all kinds, including bug reports, feature requests, and code contributions. Thank you for your interest in contributing to our library!
+
+
